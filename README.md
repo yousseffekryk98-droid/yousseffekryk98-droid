@@ -4,15 +4,42 @@
 I am a Computer Science student at ECU and the Founder of **UniBite**. I specialize in building scalable, secure systems with a heavy focus on **Defensive Engineering** and intellectual property protection.
 
 ---
-# Technical Stack
+## 🛠️ Technical Stack
 
-| Category | Technologies |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,css,kotlin,react,nextjs,vite,tailwind,supabase,postgres,sqlite,nodejs,docker,linux,git,github,githubactions,cloudflare,netlify,electron,androidstudio,arduino,unreal,threejs,opencv&perline=9" alt="Technology icons: C++, Python, JavaScript, TypeScript, HTML, CSS, Kotlin, React, Next.js, Vite, Tailwind, Supabase, PostgreSQL, SQLite, Node.js, Docker, Linux, Git, GitHub, GitHub Actions, Cloudflare, Netlify, Electron, Android Studio, Arduino, Unreal Engine, Three.js and OpenCV" />
+</p>
+
+| Domain | Technologies & tools used |
 | :--- | :--- |
-| **Frontend** | HTML5, CSS3, React, Vite, TypeScript, Tailwind CSS |
-| **Backend** | Supabase, PostgreSQL |
-| **Languages** | C++, TypeScript, HTML/CSS |
-| **Embedded/Hardware** | ESP32, Arduino, Robotic Systems |
-| **Game Dev** | Unreal Engine (C++ Classes/Actors/Blueprints) |
+| **Programming languages** | C++, Python, JavaScript, TypeScript, SQL, Kotlin, HTML5 & CSS3 |
+| **Frontend & web frameworks** | React, Next.js, Vite, React Router, Tailwind CSS, Radix UI, shadcn/ui, Lucide |
+| **Backend & data** | Supabase, PostgreSQL, Supabase Auth, Row-Level Security (RLS), REST APIs, Node.js, SQLite, Dexie.js / IndexedDB |
+| **State & forms** | Zustand, TanStack Query, React Hook Form, Zod |
+| **Mobile & desktop** | React Native, Expo, Android SDK, Kotlin native modules, Capacitor, Electron, ESC/POS receipt printing |
+| **AI & computer vision** | Python, ONNX Runtime, rembg, U²-Net, IS-Net, OpenCV, Tesseract OCR, Streamlit |
+| **Embedded & robotics** | ESP32, Arduino, C/C++ firmware, sensors, motor control & robotic systems |
+| **Game development & 3D** | Unreal Engine, C++ Actors & Classes, Blueprints, Three.js |
+| **DevOps & hosting** | Git, GitHub, GitHub Actions, Docker, Docker Compose, Linux, Cloudflare Workers & Pages, Netlify |
+| **Security & networking** | Defensive engineering, license gating, database access controls, Docker network labs, iptables, IDS / Snort |
+| **Testing & quality** | Playwright, ESLint, TypeScript type checking, Python unittest, Node.js test runner |
+| **Reporting & visualization** | Recharts, Chart.js, jsPDF, SheetJS (XLSX), QR codes |
+| **Web engineering** | Responsive design, bilingual Arabic/English interfaces, RTL layouts, accessibility, SEO, performance optimization |
+
+## 📊 GitHub Statistics & Language Distribution
+
+<p align="center">
+  <a href="https://github.com/yousseffekryk98-droid">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yousseffekryk98-droid&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub activity statistics" />
+  </a>
+  <a href="https://github.com/yousseffekryk98-droid?tab=repositories">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=yousseffekryk98-droid&amp;layout=compact&amp;langs_count=10&amp;theme=transparent&amp;hide_border=true" alt="Top programming languages and their relative percentages" />
+  </a>
+</p>
+
+> The dynamic language card reflects measurable code volume in eligible public repositories, not proficiency or time spent programming. Private commercial repositories are not included in this language breakdown, so the technical stack above reflects a broader set of technologies used in my projects.
+
+[Explore public repositories](https://github.com/yousseffekryk98-droid?tab=repositories) · [View GitHub contribution activity](https://github.com/yousseffekryk98-droid#contribution-activity)
 
 ---
 
