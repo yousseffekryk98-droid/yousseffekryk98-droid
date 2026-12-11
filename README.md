@@ -62,17 +62,22 @@ I utilize an **AI-Augmented workflow** to accelerate the shipping of web interfa
 
 | Project | Live Deployment | GitHub | Focus |
 | :--- | :--- | :--- | :--- |
+| 🎱 **RAV Club** | [rav-club.pages.dev](https://rav-club.pages.dev/) | [RAV_CLUB](https://github.com/yousseffekryk98-droid/RAV_CLUB) | Gaming club bookings · Admin & cashier platform |
+| 🌴 **Beit Al Tamr** | [beit-altamr.pages.dev](https://beit-altamr.pages.dev/) | [Beit-altamr](https://github.com/yousseffekryk98-droid/Beit-altamr) | Dates & specialty products e-commerce |
+| 🍫 **Pharolat Chocolate** | [pharolat-choclate.pages.dev](https://pharolat-choclate.pages.dev/) | [pharolat_choclate](https://github.com/yousseffekryk98-droid/pharolat_choclate) | Chocolate e-commerce & product catalog |
+| 🎁 **Hedity** | [hedity-production.pages.dev](https://hedity-production.pages.dev/) | [Hedity-production](https://github.com/yousseffekryk98-droid/Hedity-production) | E-commerce platform |
+| 🎓 **Ahmed Farouk** | [ahmed-farouk.pages.dev](https://ahmed-farouk.pages.dev/) | [Ahmed_farouk](https://github.com/yousseffekryk98-droid/Ahmed_farouk) | Educational platform · Student & admin portal |
 | 👤 **Portfolio Profile** | [profile-vqs.pages.dev](https://profile-vqs.pages.dev/) | [profile](https://github.com/yousseffekryk98-droid/profile) | Personal portfolio & project showcase |
 | 🏥 **Dr. Bassem ERP** | [dr-bassem-erp.pages.dev](https://dr-bassem-erp.pages.dev/) | [dr-bassem-erp](https://github.com/yousseffekryk98-droid/dr-bassem-erp) | Clinic ERP & operations platform |
 | 🍱 **UniBite** | [unibite-app.com](https://unibite-app.com/) · [Pages](https://unibite.pages.dev/) | [dinin](https://github.com/yousseffekryk98-droid/dinin) | Campus platform · ERP · Food-Tech |
 | 🩺 **Dr. Mostafa Akram** | [dr-mostafa-akram.pages.dev](https://dr-mostafa-akram.pages.dev/) | [dr-mostafa-akram](https://github.com/yousseffekryk98-droid/dr-mostafa-akram) | Professional web platform |
 | ♟️ **New Chess Cairo** | [new-chess-cairo1.pages.dev](https://new-chess-cairo1.pages.dev/) | [new-chess-cairo1](https://github.com/yousseffekryk98-droid/new-chess-cairo1) | Chess platform |
-| 🩺 **Dr. Tarek El Shabouny** | [dr-tarek-elshabouny.com](https://dr-tarek-elshabouny.com/) | [-Dr.-Tarek-El-Shabouny](https://github.com/yousseffekryk98-droid/-Dr.-Tarek-El-Shabouny) | Medical website |
+| 🩺 **Dr. Tarek El Shabouny** | [dr-tarek-elshabouny.com](https://dr-tarek-elshabouny.com/) · [Pages](https://dr--tarek-el-shabouny.pages.dev/) | [-Dr.-Tarek-El-Shabouny](https://github.com/yousseffekryk98-droid/-Dr.-Tarek-El-Shabouny) | Medical website |
 | 💪 **T7ady Elawzan** | [t7ady-elawzan.pages.dev](https://t7ady-elawzan.pages.dev/) | [t7adyelawzan_1](https://github.com/yousseffekryk98-droid/t7adyelawzan_1) | Fitness & community platform |
 | 🏥 **7 Centers CMC** | [7-centr.pages.dev](https://7-centr.pages.dev/) | [7-centers-cmc](https://github.com/yousseffekryk98-droid/7-centers-cmc) | Multi-center web platform |
 | 🧾 **TEQ Mido ERP** | [teq-mido-erp.pages.dev](https://teq-mido-erp.pages.dev/) | [teq_mido-erp](https://github.com/yousseffekryk98-droid/teq_mido-erp) | ERP system |
 | 🍽️ **Neamah Menu** | [neamah-menu-final.pages.dev](https://neamah-menu-final.pages.dev/) | [neamah_menu_final](https://github.com/yousseffekryk98-droid/neamah_menu_final) | Digital menu |
-| 🏢 **Trust Egypt for Quality** | [teqegypt.com](https://teqegypt.com/) | [TEQ_TRUS_EGYPT_FOR_QUALITY](https://github.com/yousseffekryk98-droid/TEQ_TRUS_EGYPT_FOR_QUALITY) | Corporate platform |
+| 🏢 **Trust Egypt for Quality** | [teqegypt.com](https://teqegypt.com/) · [Pages](https://teq-trus-egypt-for-quality.pages.dev/) | [TEQ_TRUS_EGYPT_FOR_QUALITY](https://github.com/yousseffekryk98-droid/TEQ_TRUS_EGYPT_FOR_QUALITY) | Corporate platform |
 | 🦾 **Muscle Clinic** | [muscle-clinic.pages.dev](https://muscle-clinic.pages.dev/) | — | Clinic website |
 | 🥷 **LEGO Ninjago Tournament** | [lego-ninjago-tournament.pages.dev](https://lego-ninjago-tournament.pages.dev/) | [LEGO-Ninjago-Tournament](https://github.com/yousseffekryk98-droid/LEGO-Ninjago-Tournament) | 3D LEGO Ninjago fighting game |
 | 📚 **Pediatrics Exam Lab** | [pediatrics-mbi.pages.dev](https://pediatrics-mbi.pages.dev/) | [pediatrics](https://github.com/yousseffekryk98-droid/pediatrics) | Pediatrics exam simulator · MCQs · Essay practice |
