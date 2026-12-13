@@ -90,7 +90,7 @@ I utilize an **AI-Augmented workflow** to accelerate the shipping of web interfa
 | Project | Live Deployment | GitHub | Focus |
 | :--- | :--- | :--- | :--- |
 | 🎱 **RAV Club** | [rav-club.pages.dev](https://rav-club.pages.dev/) | [RAV_CLUB](https://github.com/yousseffekryk98-droid/RAV_CLUB) | Gaming club bookings · Admin & cashier platform |
-| 🌴 **Beit Al Tamr** | [beit-altamr.pages.dev](https://beit-altamr.pages.dev/) | [Beit-altamr](https://github.com/yousseffekryk98-droid/Beit-altamr) | Dates & specialty products e-commerce |
+| 🌴 **Beit Al Tamr** | [https://tomoortamim.com/](https://tomoortamim.com/) | [Beit-altamr](https://github.com/yousseffekryk98-droid/Beit-altamr) | Dates & specialty products e-commerce |
 | 🍫 **Pharolat Chocolate** | [pharolat-choclate.pages.dev](https://pharolat-choclate.pages.dev/) | [pharolat_choclate](https://github.com/yousseffekryk98-droid/pharolat_choclate) | Chocolate e-commerce & product catalog |
 | 🎁 **Hedity** | [hedity-production.pages.dev](https://hedity-production.pages.dev/) | [Hedity-production](https://github.com/yousseffekryk98-droid/Hedity-production) | E-commerce platform |
 | 🎓 **Ahmed Farouk** | [ahmed-farouk.pages.dev](https://ahmed-farouk.pages.dev/) | [Ahmed_farouk](https://github.com/yousseffekryk98-droid/Ahmed_farouk) | Educational platform · Student & admin portal |
