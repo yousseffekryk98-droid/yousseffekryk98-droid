@@ -8,7 +8,7 @@ I am a Computer Science student at ECU and the Founder of **UniBite**. I special
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,css,kotlin,react,nextjs,vite,tailwind,supabase,postgres,sqlite,nodejs,docker,linux,git,github,githubactions,cloudflare,netlify,electron,androidstudio,arduino,unreal,threejs,opencv&perline=9" alt="Technology icons: C++, Python, JavaScript, TypeScript, HTML, CSS, Kotlin, React, Next.js, Vite, Tailwind, Supabase, PostgreSQL, SQLite, Node.js, Docker, Linux, Git, GitHub, GitHub Actions, Cloudflare, Netlify, Electron, Android Studio, Arduino, Unreal Engine, Three.js and OpenCV" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/assembly/assembly-original.svg" width="48" height="48" alt="Assembly (x86)" title="Assembly (x86)" />
+  <img src="./assets/assembly.svg" width="48" height="48" alt="Assembly (x86)" title="Assembly (x86)" />
 </p>
 
 | Domain | Technologies & tools used |
