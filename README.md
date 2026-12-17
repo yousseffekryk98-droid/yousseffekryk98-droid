@@ -35,22 +35,19 @@ I am a Computer Science student at ECU and the Founder of **UniBite**. I special
     <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yousseffekryk98-droid&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub activity statistics" />
   </a>
   <a href="https://github.com/yousseffekryk98-droid?tab=repositories">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=yousseffekryk98-droid&amp;layout=compact&amp;langs_count=10&amp;theme=transparent&amp;hide_border=true" alt="Top programming languages and their relative percentages" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=yousseffekryk98-droid&amp;layout=compact&amp;langs_count=20&amp;theme=transparent&amp;hide_border=true" alt="Top programming languages and their relative percentages" />
   </a>
 </p>
 
 > The dynamic language card reflects measurable code volume in eligible public repositories, not proficiency or time spent programming. Private commercial repositories are not included in this language breakdown, so the technical stack above reflects a broader set of technologies used in my projects.
+
+**Additional language experience:** [Assembly (x86)](https://github.com/yousseffekryk98-droid/assembly) — may not appear in the dynamic chart if its code volume is below the displayed languages.
 
 [Explore public repositories](https://github.com/yousseffekryk98-droid?tab=repositories) · [View GitHub contribution activity](https://github.com/yousseffekryk98-droid#contribution-activity)
 
 ---
 
 ### 📂 Featured Projects
-
-#### 🧠 [Assembly Language (x86)](https://github.com/yousseffekryk98-droid/assembly)
-*Low-level programming and computer architecture coursework.*
-- Wrote Assembly programs to practice instruction sets, registers, memory operations, and control flow.
-- Organized semester exercises and related code in a dedicated [Assembly repository](https://github.com/yousseffekryk98-droid/assembly).
 
 #### 🍱 UniBite :[ unibite-app.com](https://unibite-app.com/)
 *A Campus-based ERP & Food-Tech Platform.*
