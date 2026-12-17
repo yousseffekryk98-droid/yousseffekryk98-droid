@@ -12,7 +12,7 @@ I am a Computer Science student at ECU and the Founder of **UniBite**. I special
 
 | Domain | Technologies & tools used |
 | :--- | :--- |
-| **Programming languages** | C++, Python, JavaScript, TypeScript, SQL, Kotlin, HTML5 & CSS3 |
+| **Programming languages** | C++, Assembly (x86), Python, JavaScript, TypeScript, SQL, Kotlin, HTML5 & CSS3 |
 | **Frontend & web frameworks** | React, Next.js, Vite, React Router, Tailwind CSS, Radix UI, shadcn/ui, Lucide |
 | **Backend & data** | Supabase, PostgreSQL, Supabase Auth, Row-Level Security (RLS), REST APIs, Node.js, SQLite, Dexie.js / IndexedDB |
 | **State & forms** | Zustand, TanStack Query, React Hook Form, Zod |
@@ -44,6 +44,11 @@ I am a Computer Science student at ECU and the Founder of **UniBite**. I special
 ---
 
 ### 📂 Featured Projects
+
+#### 🧠 [Assembly Language (x86)](https://github.com/yousseffekryk98-droid/assembly)
+*Low-level programming and computer architecture coursework.*
+- Wrote Assembly programs to practice instruction sets, registers, memory operations, and control flow.
+- Organized semester exercises and related code in a dedicated [Assembly repository](https://github.com/yousseffekryk98-droid/assembly).
 
 #### 🍱 UniBite :[ unibite-app.com](https://unibite-app.com/)
 *A Campus-based ERP & Food-Tech Platform.*
