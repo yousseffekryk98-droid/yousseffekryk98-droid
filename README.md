@@ -4,6 +4,13 @@
 I am a Computer Science student at ECU and the Founder of **UniBite**. I specialize in building scalable, secure systems with a heavy focus on **Defensive Engineering** and intellectual property protection.
 
 ---
+## 🏢 Vancom Systems
+
+I co-founded **[Vancom Systems](https://vancom-systems.com/)**, a software and engineering studio delivering web platforms, mobile applications, business systems, and connected hardware solutions.
+
+[Explore Vancom Systems →](https://vancom-systems.com/)
+
+---
 ## 🛠️ Technical Stack
 
 <p align="center">
